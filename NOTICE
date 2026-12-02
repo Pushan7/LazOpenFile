@@ -1,0 +1,26 @@
+LazOpenFile
+
+Inspired by the Open File expert in GExperts.
+GExperts is copyright 1996-2026 by Thomas Mueller, Erik Berry and the GExperts
+development team. The original license is preserved verbatim in LICENSE and
+docs/GEXPERTS-LICENSE.txt. These terms govern redistribution of this project;
+this repository does not relicense GExperts under MIT, BSD or LGPL.
+
+Reference implementation examined:
+  https://svn.code.sf.net/p/gexperts/code/trunk/Source/OpenFile/
+  Working-copy revision of GX_OpenFile.pas: 6158
+  Analysis date: 2026-11-23
+
+Reference modules:
+  Source/OpenFile/GX_OpenFile.pas
+  Source/OpenFile/GX_OpenFileConfig.pas
+  Source/OpenFile/GX_OpenFileList.pas
+  Source/Utils/GX_GenericUtils.pas
+  Documentation/GExperts-Help/Topics/OpenFile.xml
+  Documentation/License.txt
+
+LazOpenFile implements the selected behavior in new FPC/LCL units. It does not
+include GExperts, dzlib, Favorites frame, ToolsAPI, VCL or other third-party
+source files. The reference SVN checkout is not part of this repository and
+was not modified. No GExperts binary or modified GExperts source distribution
+is included. See docs/PORTING.md for the scope and implementation changes.

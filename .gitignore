@@ -1,0 +1,13 @@
+lib/
+build/
+*.bak
+*.ppu
+*.o
+*.or
+*.compiled
+*.exe
+*.dbg
+*.rst
+*.rsj
+*.lps
+backup/

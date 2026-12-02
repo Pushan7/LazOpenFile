@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LazOpenFile 0.1\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: lofstrings.stitle
+msgid "LazOpenFile"
+msgstr ""
+
+#: lofstrings.scommand
+msgid "Open File (LazOpenFile)..."
+msgstr ""
+
+#: lofstrings.sproject
+msgid "Project"
+msgstr ""
+
+#: lofstrings.ssearchpaths
+msgid "Search Paths"
+msgstr ""
+
+#: lofstrings.ssources
+msgid "Lazarus/FPC Sources"
+msgstr ""
+
+#: lofstrings.sfavorites
+msgid "Favorites"
+msgstr ""
+
+#: lofstrings.srecent
+msgid "Recent"
+msgstr ""
+
+#: lofstrings.sfilter
+msgid "Filter:"
+msgstr ""
+
+#: lofstrings.sprefix
+msgid "Match from start"
+msgstr ""
+
+#: lofstrings.sfilename
+msgid "File name"
+msgstr ""
+
+#: lofstrings.sdirectory
+msgid "Directory"
+msgstr ""
+
+#: lofstrings.sopen
+msgid "Open"
+msgstr ""
+
+#: lofstrings.scancel
+msgid "Cancel"
+msgstr ""
+
+#: lofstrings.soptions
+msgid "Options..."
+msgstr ""
+
+#: lofstrings.srefresh
+msgid "Refresh"
+msgstr ""
+
+#: lofstrings.saddfavorite
+msgid "Add favorite"
+msgstr ""
+
+#: lofstrings.sremovefavorite
+msgid "Remove favorite"
+msgstr ""
+
+#: lofstrings.sclearrecent
+msgid "Clear recent"
+msgstr ""
+
+#: lofstrings.sscanning
+msgid "Scanning..."
+msgstr ""
+
+#: lofstrings.scount
+#, object-pascal-format
+msgid "%d files"
+msgstr ""
+
+#: lofstrings.sscanerror
+#, object-pascal-format
+msgid "Search error: %s"
+msgstr ""
+
+#: lofstrings.ssettingstitle
+msgid "LazOpenFile Options"
+msgstr ""
+
+#: lofstrings.sgroups
+msgid "File groups (one Name=*.pas;*.pp entry per line):"
+msgstr ""
+
+#: lofstrings.sdirectories
+msgid "Additional search directories (one absolute path or IDE macro per line):"
+msgstr ""
+
+#: lofstrings.srecursive
+msgid "Search additional directories recursively"
+msgstr ""
+
+#: lofstrings.ssave
+msgid "Save"
+msgstr ""
+
+#: lofstrings.sinvalidgroups
+msgid "Enter at least one group. Each line must contain a unique name and extensions: Name=*.pas;*.pp"
+msgstr ""
+
+#: lofstrings.ssaveerror
+#, object-pascal-format
+msgid "Could not save LazOpenFile settings: %s"
+msgstr ""
