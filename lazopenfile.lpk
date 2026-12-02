@@ -11,9 +11,10 @@
       </SearchPaths>
       <Other><CustomOptions Value="-Sa"/></Other>
     </CompilerOptions>
+    <Author Value="GExperts development team; Lazarus port by Pushan7"/>
     <Description Value="Quick file navigation for Lazarus IDE, inspired by GExperts Open File."/>
     <License Value="See LICENSE and docs/GEXPERTS-LICENSE.txt"/>
-    <Version Major="0" Minor="1"/>
+    <Version Major="0" Minor="1" Release="1"/>
     <Files>
       <Item><Filename Value="src/lofregister.pas"/><HasRegisterProc Value="True"/><UnitName Value="LofRegister"/></Item>
       <Item><Filename Value="src/lofcore.pas"/><UnitName Value="LofCore"/></Item>
